@@ -1,3 +1,4 @@
+
 # Mohammed Nihad
 
 Static HTML, CSS and vanilla ES modules. No build or package installation. From this folder run `python -m http.server 8000` and open [localhost](http://localhost:8000). The separate Nihad-Classic.html is a standalone snapshot. Deploy the source folder for smaller initial downloads.
@@ -56,3 +57,6 @@ The footer motion control saves a preference and reloads. OS reduced motion over
 
 For instant anchor jumps remove the scroll-behavior rule and disable smooth. For static chips and links remove their hover transforms and background-size transitions. To disable glass blur remove backdrop-filter declarations. To remove grain hide body::after. The horizontal showcase uses native scroll snap. Remove scroll-snap-type to disable snapping. The terminal opens with the >_ button. Commands include help, whoami, education, skills, experience, projects, contact, clear and exit.
 The homepage Download CV button saves assets/resume.pdf separately from the terminal.
+
+
+
